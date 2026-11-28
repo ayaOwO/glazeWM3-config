@@ -1,9 +1,10 @@
 {
-  "$schema": "https://github.com/glzr-io/zebar/raw/v2.4.0/resources/settings-schema.json",
+  "$schema": "https://github.com/glzr-io/zebar/raw/v3.3.1/resources/settings-schema.json",
   "startupConfigs": [
     {
-      "path": "catppuccin-vite\\catppuccin-glazewm-vite.zebar.json",
-      "preset": "anchor"
+      "pack": "Notch",
+      "widget": "with-glazewm",
+      "preset": "default"
     }
   ]
 }
